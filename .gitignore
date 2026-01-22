@@ -1,0 +1,4 @@
+secret.yaml
+# Ignore local minikube state or other potential temp files
+.minikube/
+*.log
