@@ -1,4 +1,6 @@
 secret.yaml
+localhost.key
+localhost.crt
 # Ignore local minikube state or other potential temp files
 .minikube/
 *.log
